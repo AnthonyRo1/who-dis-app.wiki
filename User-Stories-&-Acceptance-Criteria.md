@@ -126,7 +126,7 @@
 
 * A logged-in user who sends a direct message, should see a button that allows them to delete their message
 
-# 5. _Live messaging_
+# 5. _Messaging_
 
 ### CREATE
 
