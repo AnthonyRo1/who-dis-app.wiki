@@ -31,7 +31,7 @@
   * In order to display the channels belonging to a server, this route will make a GET request to ```/api/channels/id WHERE /api/servers/:id``` 
 
 ## **Channels**
-* GET ```/channels/:channelId``` 
+* GET ```/servers/:serverId/:channelId``` 
   * This route displays the name of the channel, the name of the server the channel belongs to, all of the chats within the channel, as well as all of the users belonging to the channel.
   * This route will make a GET request to ```/api/channels/:id```
   * In order to view all of the chats within a channel, this route will make a GET request to ```/api/messages WHERE /api/channels/:id```
