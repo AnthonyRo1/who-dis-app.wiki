@@ -98,8 +98,7 @@
 ### DELETE 
 
 * A logged-in owner of the channel will be able to delete the channel and all of its contents
-
-# 4. _Direct messaging_
+# 4. _Direct messaging_ 
 
 ### CREATE 
 
